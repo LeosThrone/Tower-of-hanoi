@@ -27,19 +27,23 @@ bash
 ## 📷 Screenshots
 
 ### 1. Program Menu
+
 ![Program Menu](screenshots/menu.png)
 
 ### 2. Initial Tower State
 Example: All disks stacked on Tower A
+
 ![Initial State](screenshots/initial.png)
 
 ### 3. Moves (Step-by-Step)
 Example: Two stages of disk movement
+
 ![Moves Stage 1](screenshots/moves.png)  
 ![Moves Stage 2](screenshots/moves2.png)
 
 ### 4. Final Tower State
 Example: All disks successfully moved to Tower C
+
 ![Final State](screenshots/end.png)
 
 ---
